@@ -162,6 +162,10 @@ window.CV = {
   /* Gallery. To add a photo: put the file in img/memories/ (or img/books/ for books) and add a line here.
      src = folder/file, c = category (journal, conference, award, book), t = short title, d = one-line description */
   memories: [
+    { src: "memories/award-global-ai-summit-2026-certificate.jpg", c: "award", t: "Global AI Summit 2026: Certificate of Appreciation", d: "Honoured for serving on the Organizing Committee (Member, Local Management Committee). Global AI Summit 2026, IEEE co-sponsored, Bennett University, 18–20 November 2026." },
+    { src: "memories/award-global-ai-summit-2026-felicitation.jpg", c: "award", t: "Global AI Summit 2026: Felicitation", d: "Receiving a memento and certificate on stage at the Global AI Summit 2026, Bennett University, Greater Noida." },
+    { src: "memories/global-ai-summit-2026-colleagues.jpg", c: "award", t: "Global AI Summit 2026", d: "With colleagues at the Global AI Summit 2026 (International Conference on AI & Emerging Technology 3.0), Bennett University." },
+    { src: "memories/global-ai-summit-2026-audience.jpg", c: "award", t: "Global AI Summit 2026", d: "At a session of the Global AI Summit 2026, Bennett University, Greater Noida, 18–20 November 2026." },
     { src: "memories/journal-cyber-physical-human-systems.jpg", c: "journal", t: "Journal paper published", d: "Engineering interconnected cyber-physical-human systems for IoT applications: A review. International Journal of System Assurance Engineering and Management, Springer." },
     { src: "memories/journal-complex-handwriting.jpg", c: "journal", t: "Journal paper published", d: "Feature-driven deep architecture for high-precision recognition of complex handwriting. Computational Intelligence, Wiley." },
     { src: "memories/journal-coedmtvideo.jpg", c: "journal", t: "Journal paper published", d: "CoEDMTVideo: Collaborative edge computing and optimal ensemble deep Q-learning network for distributed model training in IoT video stream environments. International Journal of Fuzzy Systems, Springer." },
